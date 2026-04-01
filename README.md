@@ -1,0 +1,1 @@
+Enterprise-grade MLOps pipeline for Network Intrusion Detection. Features a 5-stage modular architecture, ETL via MongoDB Atlas, S3 artifact versioning, and automated CI/CD deployment to AWS.
