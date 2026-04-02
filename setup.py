@@ -1,0 +1,29 @@
+from setuptools import find_packages, setup
+from typing import List
+
+def get_requirements() -> List[str]:
+    """
+    This function returns a list of requirements from requirements.txt
+    """
+    requirement_lst: List[str] = []
+    try:
+        with open('requirements.txt', 'r') as file:
+            lines = file.readlines()
+            for line in lines:
+                requirement = line.strip()
+                ## ignore empty lines and the editable install flag '-e .'
+                if requirement and requirement != '-e .':
+                    requirement_lst.append(requirement)
+    except FileNotFoundError:
+        print("requirements.txt file not found")
+
+    return requirement_lst
+
+setup(
+    name="SentinelNetworkMLOps",  
+    version="0.0.1",
+    author="Zero",
+    author_email="zerocipherx0@gmail.com",
+    packages=find_packages(),
+    install_requires=get_requirements()
+)
