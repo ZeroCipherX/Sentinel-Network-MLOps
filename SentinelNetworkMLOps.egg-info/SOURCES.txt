@@ -1,7 +1,0 @@
-README.md
-setup.py
-SentinelNetworkMLOps.egg-info/PKG-INFO
-SentinelNetworkMLOps.egg-info/SOURCES.txt
-SentinelNetworkMLOps.egg-info/dependency_links.txt
-SentinelNetworkMLOps.egg-info/requires.txt
-SentinelNetworkMLOps.egg-info/top_level.txt

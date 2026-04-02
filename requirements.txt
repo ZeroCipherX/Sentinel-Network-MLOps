@@ -6,4 +6,4 @@ certifi
 
 
 
--e .
+# this will trigger the setup.py  -e .
